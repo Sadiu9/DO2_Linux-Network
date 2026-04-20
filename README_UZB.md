@@ -78,7 +78,7 @@ Menimcha, so‘zlarning ma’nosidan IP-manzillar tarmoqlarga, tarmoqlar esa o�
 
 Xost manziliga qo'shimcha ravishda, TCP/IP tarmog'ida port deb ataladigan tushuncha mavjud. Port - tizim resursining raqamli xarakteristikasi.
 
-Port tarmoq xostida ishlaydigan ilovaga boshqa tarmoq xostlarida ishlaydigan ilovalar (shu jumladan bir xil xostdagi boshqa ilovalar) bilan aloqa qilish uchun ajratilgan. Dasturiy ta'minot nuqtai nazaridan port - bu ba’zi bir xizmat tomonidan boshqariladigan xotira maydoni.
+Port tarmoq xostida ishlaydigan ilovaga boshqa tarmoq xostlarida ishlaydigan ilovalar (shu jumladan bir xil xostdagi boshqa ilovalar) bilan aloqa qilish uchun ajratilgan. Dasturiy ta'minot nuqtai nazaridan, portni OT yadrosi orqali xizmat tomonidan boshqariladigan ma'lumotlar buferiga bog'langan identifikator sifatida ko'rib chiqish mumkin.
 
 IP protokoli protokol ierarxiyasida **TCP** va **UDP** dan pastda joylashgan va tarmoqdagi ma'lumotlarni uzatish va yo'naltirish uchun javobgardir.
 
@@ -148,7 +148,7 @@ Ishingiz natijasida siz bajarilgan vazifalar haqida hisobot topshirishingiz kera
 - Hisobotdagi har bir skrinshot qisqacha belgilanishi kerak (skrinshotda ko'rsatilganidek).
 - Barcha skrinshotlar ekranning faqat kerakli qismi ko'rinadigan tarzda kesilgan.
 - Bitta skrinshotda bir vaqtning o'zida bir nechta vazifa nuqtalarini ko'rsatishga ruxsat beriladi, ammo ularning barchasi skrinshotning sarlavhasida tasvirlangan bo'lishi kerak.
-- Vazifa davomida yaratilgan barcha virtual mashinalarda o'rnating **Ubuntu 20.04 Server LTS**.
+- Vazifa davomida yaratilgan barcha virtual mashinalarda o'rnating **Ubuntu 24.04 Server LTS**.
 
 Utilitalar ro’yxati: `ipcalc`, `ip`, `netplan`, `netstat`, `iperf3`, `iptables`, `ping`, `nmap`, `sysctl`, `tcpdump`, `traceroute`, `systemctl`, `telnet`, `dhclient`, `isc-dhcp-server`, `apache2`.
 

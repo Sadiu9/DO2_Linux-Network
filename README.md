@@ -92,7 +92,7 @@ I think it's clear from the meaning of those words that IP addresses are divided
 (it would be more accurate to say: a host address can be divided into subnets).
 
 Apart from the host address in a **TCP/IP** network, there is such a thing as a port. A port is a numerical characteristic of some system resource.
-A port is given to an application running on some network host to communicate with applications running on other network hosts (including other applications on the same host). In software terms, a port is an area of memory that is controlled by a service.
+A port is given to an application running on some network host to communicate with applications running on other network hosts (including other applications on the same host). In software terms, a port can be thought of as an identifier that is bound to a data buffer managed by a service through the OS kernel.
 
 The IP protocol lies below **TCP** and **UDP** in the protocol hierarchy and is responsible for transmitting and routing information in a network.
 To do this, IP encapsulates each chunk of information (**TCP** or **UDP** packet) in another packet — an IP packet or IP datagram, which stores a header about the source, destination and route.
@@ -152,7 +152,7 @@ As a result of the work you should provide a report with completed tasks. Each p
 - Each screenshot in the report must be briefly captioned (what’s in the screenshot);
 - All screenshots must be cropped so that only the relevant part of the screen is shown;
 - It’s allowed to have several task points shown in one screenshot, but they must all be described in the caption;
-- Install **Ubuntu 20.04 Server LTS** on all virtual machines created during the task.
+- Install **Ubuntu 24.04 Server LTS** on all virtual machines created during the task.
 
 List of utilities: `ipcalc`, `ip`, `netplan`, `netstat`, `iperf3`, `iptables`, `ping`, `nmap`, `sysctl`, `tcpdump`, `traceroute`, `systemctl`, `telnet`, `dhclient`, `isc-dhcp-server`, `apache2`.
 
