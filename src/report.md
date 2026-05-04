@@ -150,3 +150,42 @@
 
 ## Part 7. NAT
 
+- В файле /etc/apache2/ports.conf на ws22 и r1 изменил строку Listen 80 на Listen 0.0.0.0:80
+
+![alt text](screens/7.1.png)
+
+- Запустил веб-сервер Apache командой service apache2 start на ws22 и r1
+![alt text](screens/7.2.png)
+
+- ws22 не пингуется с r1
+![alt text](screens/7.3.png)
+
+- ws22 пингуется с r1
+![alt text](screens/7.4.png)
+
+- Включил SNAT для адресов за r2 и включил DNAT на 8080 порту машины r2
+![alt text](screens/7.5.png)
+
+- Подключился к серверу на r2 с ws22
+
+![alt text](screens/7.6.png)
+
+- Подключился к серверу на ws22 с r1
+
+![alt text](screens/7.7.png)
+
+## Part 8. Дополнительно. Знакомство с SSH Tunnels
+
+- Запустил веб-сервер на ws22 только на localhost
+
+![alt text](screens/8.1.png)
+
+- Воспользовался Local TCP forwarding с ws21 до ws22, чтобы получить доступ к веб-серверу на ws22 с ws21 с помощью команды на wm21 ssh -L 8080:localhost:80 ws22@10.20.0.12
+
+- Воспользовался Remote TCP forwarding c ws11 до ws22, чтобы получить доступ к веб-серверу на ws22 с ws11 с помощью команды на wm11 ssh -R 8080:localhost:80 ws11@10.10.0.5
+
+- После этого на wm11 и wm21 перешел во второй терминал и прописал telnet 127.0.0.1 8080 
+
+![alt text](screens/8.2.png)
+
+![alt text](screens/8.3.png)
